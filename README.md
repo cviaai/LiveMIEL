@@ -91,16 +91,16 @@ The parameters `lowSigm`, `highSigm`, and `MinNucleusArea` **scale linearly** wi
 
 If you use this package in your publications or in other work, please cite it as follows:
    ```bibtex
-   @article{stepanov2024iPSC,
-     title={Tracking induced pluripotent stem cell differentiation with a fluorescent genetically encoded epigenetic probe},
-     author={Stepanov, A. I. and Shuvaeva, A. A. and Putlyaeva, L. V. and Lukyanov, D. K. and Galiakberova, A. A. and Gorbachev, D. A. and Maltsev, D. I. and Pronina, V. and Dylov and D. V. and Terskikh, A. V. and Lukyanov, K. A. and Gurskaya, N. G.},
-     journal={Cellular and Molecular Life Sciences},
-     number = {1},
-     pages = {381},
-     volume = {81},
-     doi = {/10.1007/s00018-024-05359-0},
-     url = {https://link.springer.com/article/10.1007/s00018-024-05359-0}
-     year = {2024}
+   @article{11806593,
+     author={Shuvaeva, Alexandra A. and Putlyaeva, Lidia V. and Stepanov, Afanasii I. and Dylov, Dmitry V.},
+     journal={IEEE Access}, 
+     title={LiveMIEL+: Processing Microscopy Images of Epigenetic Landscapes}, 
+     year={2026},
+     volume={14},
+     number={},
+     pages={189633-189654},
+     doi={10.1109/ACCESS.2026.3756147}, 
+     year={2026}
    }
    
 
