@@ -99,7 +99,8 @@ If you use this package in your publications or in other work, please cite it as
      volume={14},
      number={},
      pages={189633-189654},
-     doi={10.1109/ACCESS.2026.3756147}, 
+     doi={10.1109/ACCESS.2026.3756147},
+     url={https://ieeexplore.ieee.org/document/11806593}, 
      year={2026}
    }
    
